@@ -1,9 +1,9 @@
 :root{--bg:#dbe6f5;--ink:#1c2745;--navy:#23366b;--line:#cfdff4;--margin:#e8658b;--ok:#1f8a5b;--bad:#c0392b;--mut:#5b6785}
 @media(prefers-color-scheme:dark){:root{--bg:#141b2e;--ink:#e6ecfb;--navy:#8fb0ff;--line:#2a3a5f;--mut:#9aa7c7}.card .face,.tile,.set,input,textarea,.row{background:#1d2742!important;color:var(--ink)}.btn{color:#101830!important}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
-header{padding:16px 24px}.logo{font:700 24px Rockwell,"Roboto Slab",Georgia,serif;color:var(--navy);text-decoration:none}
-main{max-width:860px;margin:0 auto;padding:0 20px 60px}
+body{min-height:100vh;display:flex;flex-direction:column;margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{padding:16px 24px}.logo{display:inline-flex;align-items:center;gap:10px;font:700 24px Rockwell,"Roboto Slab",Georgia,serif;color:var(--navy);text-decoration:none}
+main{flex:1 0 auto;width:100%;max-width:860px;margin:0 auto;padding:0 20px 60px}
 h1,h2{font-family:Rockwell,"Roboto Slab",Georgia,serif;color:var(--navy);margin:.2em 0 .5em}
 .btn{background:var(--navy);color:#fff;border:0;border-radius:6px;padding:9px 16px;font:inherit;cursor:pointer;text-decoration:none;display:inline-block}
 .btn.alt{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
@@ -31,3 +31,10 @@ input,textarea{font:inherit;color:var(--ink);padding:9px 12px;border:2px solid v
 .tile.sel{border-color:var(--navy);background:var(--line)}.tile.gone{visibility:hidden}.tile.wrong{border-color:var(--bad)}
 @media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr}.face{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.card,.prog i{transition:none}}
+
+.logo img{border-radius:8px;display:block}
+footer{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;padding:22px 20px;border-top:2px solid var(--line)}
+footer a{display:inline-flex;align-items:center;gap:8px;color:var(--mut);text-decoration:none;font-size:13px}
+footer a:hover{color:var(--ink)}
+footer img{width:20px;height:20px;object-fit:contain}
+footer a:focus-visible{outline:3px solid var(--margin);outline-offset:3px}
